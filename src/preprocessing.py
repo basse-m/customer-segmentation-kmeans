@@ -46,7 +46,7 @@ def clean_data(df):
     df = rename_columns(df)
     check_outliers_iqr(df, ["Age", "Income", "SpendingScore"])
 
-    # Remove duplicates and missing values (none expected, but this keeps the pipeline safe)
+    
     df = df.drop_duplicates()
     df = df.dropna()
 
